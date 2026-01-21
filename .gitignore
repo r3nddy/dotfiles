@@ -1,0 +1,21 @@
+# --- Compiled Binaries (Executables) ---
+# Ignore all .exe (Windows) or .out (Linux/macOS) files
+*.exe
+*.out
+*.app
+
+# --- Build Artifacts & Objects ---
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# --- OS Specific Files ---
+.DS_Store
+Thumbs.db
+
+# --- VS Code & Local Settings ---
+# Ignores local VS Code folders that might be auto-generated during testing
+.vscode/
+.history/
+*.log
