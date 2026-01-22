@@ -19,3 +19,7 @@ Thumbs.db
 .vscode/
 .history/
 *.log
+
+# --- PowerShell & Logs ---
+TestResults/
+.pses/
