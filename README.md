@@ -1,15 +1,30 @@
-# 🛠️ Dotfiles
+# Dotfiles
 
 <div align="center">
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
-![Neovim](https://img.shields.io/badge/NeoVim-%2357A143.svg?&style=for-the-badge&logo=neovim&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Chocolatey](https://img.shields.io/badge/Chocolatey-80B5E3?style=for-the-badge&logo=chocolatey&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=cpp,lua,neovim,powershell,py,vscode,linux,git&theme=dark)](https://skillicons.dev)
 
-**Personal development environment configurations.**  
-_Clean, fast, and easy to maintain._
+Personal development environment configurations and tooling setup.
 
 </div>
+
+---
+
+## Overview
+
+A curated collection of configuration files for development tools and environments. Designed for consistency across machines and quick setup of new development environments.
+
+## Contents
+
+- **cpp-config/** - C++ development configurations and build task templates
+- **nvim/** - Neovim configuration with LSP, plugins, and custom keybindings
+- **powershell/** - PowerShell scripts including Chocolatey package management
+- **python-config/** - Python tooling configurations (Ruff formatter, linting)
+
+## Requirements
+
+- Git
+- Operating System: Windows, Linux, or macOS
+- Neovim 0.8+ (for nvim configurations)
+- PowerShell 5.1+ or PowerShell Core (for PowerShell scripts)
+- Python 3.8+ (for Python configurations)
